@@ -1,0 +1,8 @@
+{
+  "dedicatoria": "Una frase tuya para ella.",
+  "items": [
+ 
+    {"id": "la-playa","tipo": "texto", "titulo": "Te encanta la playa", "fecha": "2026-10-25", "archivo": "mujer/la-playa.txt"},
+    {"id": "berry", "tipo":"foto", "titulo": "I love you Berry much", "fecha": "2026-12-17", "imagen": "mujer/fotos/Berry.png"}
+  ]
+}

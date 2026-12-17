@@ -1,0 +1,9 @@
+{
+  "titulo": "Título de la historia",
+  "sinopsis": "Una sinopsis corta que invite a empezar desde el capítulo uno.",
+  "capitulos": [
+    {"id": "cap-01", "titulo": "Tres metros cuadrados", "fecha": "2026-12-12", "archivo": "capitulos/cap-01.txt"},
+    {"id": "cap-02", "titulo": "23 de julio", "fecha": "2026-12-13", "archivo": "capitulos/cap-02.txt"},
+    {"id": "cap-03", "titulo": "Corbatas oscuras", "fecha": "2026-12-14", "archivo": "capitulos/cap-03.txt"}
+  ]
+}

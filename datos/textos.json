@@ -1,0 +1,8 @@
+[
+  {"id": "septiembre-amarillo","titulo": "Septiembre Amarillo", "fecha": "2026-09-15", "archivo": "textos/septiembre-amarillo.txt"},
+  {"id": "muerte", "titulo": "La muerte ganara", "fecha": "2026-10-10", "archivo": "textos/La-muerte.txt"},
+  {"id": "no-trabajo", "titulo": "La muerte no trabajo", "fecha": "2026-11-11", "archivo": "textos/no-trabajo.txt"},
+  {"id": "Casi-todas-las-noches", "titulo": "Casi todas las noches", "fecha": "2026-10-31", "archivo": "textos/casi-todas-las-noches.txt"},
+  {"id": "el-bulto", "titulo": "El bulto en la carretera", "fecha": "2026-12-16", "archivo": "textos/el-bulto.txt"},
+  {"id": "la-campana", "titulo": "La campana", "fecha": "2026-12-17", "archivo": "textos/la-campana.txt"}
+]
